@@ -1,0 +1,723 @@
+{
+  "date": "2026-12-02",
+  "census": {
+    "owned": 133,
+    "unique": 133,
+    "page_counts": [
+      50,
+      50,
+      33
+    ],
+    "public": 121,
+    "nonpublic_withheld": 12
+  },
+  "selection_cap": 100,
+  "ranking_status": "Six provisional assessments, not a final top-100 selection. Scores are judgment-based triage, not novelty or publication probabilities. Inspect remaining candidates progressively and revise ranks with evidence. Private names omitted from public ledger.",
+  "rubric": {
+    "question_and_gap": 25,
+    "data": 25,
+    "reproducibility": 20,
+    "feasibility": 15,
+    "paper_pipeline": 15
+  },
+  "ranked": [
+    {
+      "rank": 1,
+      "repository": "open-exoplanet-discovery-lab",
+      "scores": [
+        21,
+        24,
+        17,
+        13,
+        14
+      ],
+      "total": 89,
+      "last_inspected_commit": "dd927ff290d994521b50a655c5a0529fde792937",
+      "question": "SPORES-HWO sensitivity under correlated noise and instrument offsets",
+      "evidence": "README records 26 stars, 8260 nightly RVs; source and test review pending",
+      "next_experiment": "Review data registry and check finite-grid censoring by instrument count",
+      "status": "provisional README-based assessment"
+    },
+    {
+      "rank": 2,
+      "repository": "rv-activity-disentangler",
+      "scores": [
+        18,
+        23,
+        18,
+        15,
+        13
+      ],
+      "total": 87,
+      "last_inspected_commit": "7aa9b76398b3c8cd50ecd0235bee652061bf1274",
+      "question": "Short-lag solar RV selection sensitivity",
+      "evidence": "635 accepted L2 records; 264 fixed pairs; CI runner mismatch corrected; new CI queued",
+      "next_experiment": "Match independent HARPS-N and irradiance records for 3 May if coverage permits",
+      "status": "experiment completed; CI pending"
+    },
+    {
+      "rank": 3,
+      "repository": "euclid-morphology-consistency",
+      "scores": [
+        20,
+        24,
+        16,
+        12,
+        14
+      ],
+      "total": 86,
+      "last_inspected_commit": "0cc74d0809d4fa7f7a7f4300f4cc077d7fdf2696",
+      "question": "Morphology consistency across filters and methods",
+      "evidence": "README reports 20000 Q1 objects; underlying checks still pending",
+      "next_experiment": "Review existing outlier table and compare quality-stratified effect sizes",
+      "status": "provisional README-based assessment"
+    },
+    {
+      "rank": 4,
+      "repository": "exoplanet-atmosphere-retrieval-lab",
+      "scores": [
+        18,
+        24,
+        17,
+        13,
+        13
+      ],
+      "total": 85,
+      "last_inspected_commit": "a4c34e5f71146a55e302157bbab940172c728817",
+      "question": "Cross-product transmission-depth differences",
+      "evidence": "README and previously inspected 355 retained JWST bins",
+      "next_experiment": "Compare matched spectral responses rather than unmatched weighted averages",
+      "status": "provisional README-based assessment"
+    },
+    {
+      "rank": 5,
+      "repository": "dark-matter-rotation-curve-lab",
+      "scores": [
+        17,
+        24,
+        16,
+        13,
+        12
+      ],
+      "total": 82,
+      "last_inspected_commit": "c6664173d787a7af14a87b00cf96bd687808e05e",
+      "question": "Sensitivity of baryonic mass discrepancy",
+      "evidence": "README reports 175 SPARC galaxies; prior NGC 3198 audit",
+      "next_experiment": "Inspect population metadata; propagate inclination and distance systematics",
+      "status": "provisional README-based assessment"
+    },
+    {
+      "rank": 6,
+      "repository": "exolight-transit-lab",
+      "scores": [
+        18,
+        20,
+        16,
+        13,
+        12
+      ],
+      "total": 79,
+      "last_inspected_commit": "eb1ecc2ce290cf7271d6d030650e75cb89e3640b",
+      "question": "Transit window selection and uncertainty",
+      "evidence": "README records 730 processed TESS points; missing per-bin errors",
+      "next_experiment": "Recover unbinned exposure identifiers and uncertainties before fitting radius",
+      "status": "provisional README-based assessment"
+    }
+  ],
+  "review_queue": [
+    {
+      "repository": "Data-analysis-on-Disease-and-Symptoms",
+      "default_branch": "master",
+      "status": "exclude provisional non-astronomy or personal"
+    },
+    {
+      "repository": "equinox2020",
+      "default_branch": "master",
+      "status": "exclude provisional non-astronomy or personal"
+    },
+    {
+      "repository": "Team-CDC",
+      "default_branch": "main",
+      "status": "exclude provisional non-astronomy or personal"
+    },
+    {
+      "repository": "Reading-Voyager-Data-into-Python-and-Plotting",
+      "default_branch": "main",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "blimpy",
+      "default_branch": "master",
+      "status": "hold: verify upstream fork and original scope"
+    },
+    {
+      "repository": "virga",
+      "default_branch": "master",
+      "status": "hold: verify upstream fork and original scope"
+    },
+    {
+      "repository": "picaso",
+      "default_branch": "master",
+      "status": "hold: verify upstream fork and original scope"
+    },
+    {
+      "repository": "doppler-shift-visualiser",
+      "default_branch": "main",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "blackbody-radiation-visualiser",
+      "default_branch": "main",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "Biswajit1999",
+      "default_branch": "main",
+      "status": "exclude provisional non-astronomy or personal"
+    },
+    {
+      "repository": "noise-signal-simulator",
+      "default_branch": "main",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "reaction-diffusion-morphogenesis-lab",
+      "default_branch": "main",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "interactive-hr-diagram-lab",
+      "default_branch": "main",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "Pulsar_Timing_Lab",
+      "default_branch": "main",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "Gravitational_Wave_Chirp_Lab",
+      "default_branch": "main",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "Adaptive_Optics_Wavefront_Lab",
+      "default_branch": "main",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "Interferometry_Baseline_Lab",
+      "default_branch": "main",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "Hydrogen_21cm_Line_Lab",
+      "default_branch": "main",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "Jana-s-RV-Doppler-Observatory",
+      "default_branch": "main",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "Biswajit_Jana.github.io",
+      "default_branch": "main",
+      "status": "exclude provisional non-astronomy or personal"
+    },
+    {
+      "repository": "hd189733b-lightkurve-transit-starter",
+      "default_branch": "main",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "cosmicml-biodetect",
+      "default_branch": "main",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "AstroBis",
+      "default_branch": "main",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "biswajit-minigames",
+      "default_branch": "main",
+      "status": "exclude provisional non-astronomy or personal"
+    },
+    {
+      "repository": "Quantum-tunneling-spacetime",
+      "default_branch": "main",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "adjacent-atlas",
+      "default_branch": "main",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "Cosmic-Lens-Lab",
+      "default_branch": "main",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "wormhole-simulator",
+      "default_branch": "main",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "hyperdimensional-atlas",
+      "default_branch": "main",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "NASADIYA-LIGHTCONE",
+      "default_branch": "main",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "Master-Thesis-2024",
+      "default_branch": "main",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "Universe",
+      "default_branch": "main",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "hst-cte-trails",
+      "default_branch": "master",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "euclid-star-shapes",
+      "default_branch": "master",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "hst-ir-ramp-check",
+      "default_branch": "master",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "cosmic-ray-cleanup",
+      "default_branch": "master",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "euclid-spectra-quality",
+      "default_branch": "master",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "sdss-sky-glow",
+      "default_branch": "master",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "gaia-star-pairs",
+      "default_branch": "master",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "jwst-shutter-light",
+      "default_branch": "master",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "tess-stray-light",
+      "default_branch": "master",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "gamma-ray-burst-timing",
+      "default_branch": "master",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "exoplanet-atmosphere-signal",
+      "default_branch": "master",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "AETHER",
+      "default_branch": "master",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "asteroseismology-mode-lab",
+      "default_branch": "main",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "cmb-acoustic-peak-lab",
+      "default_branch": "main",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "cosmic-shear-tomography-lab",
+      "default_branch": "main",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "frb-dispersion-measure-lab",
+      "default_branch": "main",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "galaxy-clustering-correlation-lab",
+      "default_branch": "main",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "microlensing-event-lab",
+      "default_branch": "main",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "spectrograph-rv-precision-lab",
+      "default_branch": "main",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "supernova-hubble-diagram-lab",
+      "default_branch": "main",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "wasp-107b-exoplanet-report",
+      "default_branch": "master",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "wasp-96b-exoplanet-report",
+      "default_branch": "master",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "k2-18b-exoplanet-report",
+      "default_branch": "master",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "hd209458b-exoplanet-report",
+      "default_branch": "master",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "trappist-1e-exoplanet-report",
+      "default_branch": "master",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "wasp-121b-exoplanet-report",
+      "default_branch": "master",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "gj1214b-exoplanet-report",
+      "default_branch": "master",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "hd189733b-exoplanet-report",
+      "default_branch": "master",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "55cancri-e-exoplanet-report",
+      "default_branch": "master",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "hat-p-11b-exoplanet-report",
+      "default_branch": "master",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "lhs-475b-exoplanet-report",
+      "default_branch": "master",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "transit-photometry-detection-method",
+      "default_branch": "master",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "radial-velocity-detection-method",
+      "default_branch": "master",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "gravitational-microlensing-detection-method",
+      "default_branch": "master",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "direct-imaging-detection-method",
+      "default_branch": "master",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "wasp-39b-exoplanet-report",
+      "default_branch": "master",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "wasp-17b-exoplanet-report",
+      "default_branch": "master",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "wasp-18b-exoplanet-report",
+      "default_branch": "master",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "wasp-43b-exoplanet-report",
+      "default_branch": "master",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "wasp-69b-exoplanet-report",
+      "default_branch": "master",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "wasp-127b-exoplanet-report",
+      "default_branch": "master",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "wasp-12b-exoplanet-report",
+      "default_branch": "master",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "wasp-19b-exoplanet-report",
+      "default_branch": "master",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "gj3470b-exoplanet-report",
+      "default_branch": "master",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "toi-270d-exoplanet-report",
+      "default_branch": "master",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "ltt9779b-exoplanet-report",
+      "default_branch": "master",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "hd149026b-exoplanet-report",
+      "default_branch": "master",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "kepler-51b-exoplanet-report",
+      "default_branch": "master",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "hd106315b-exoplanet-report",
+      "default_branch": "master",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "hd97658b-exoplanet-report",
+      "default_branch": "master",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "toi-836b-exoplanet-report",
+      "default_branch": "master",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "gj9827d-exoplanet-report",
+      "default_branch": "master",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "hat-p-26b-exoplanet-report",
+      "default_branch": "master",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "wasp-80b-exoplanet-report",
+      "default_branch": "master",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "hat-p-32b-exoplanet-report",
+      "default_branch": "master",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "Biswajit",
+      "default_branch": "main",
+      "status": "exclude provisional non-astronomy or personal"
+    },
+    {
+      "repository": "rulescape-lab",
+      "default_branch": "main",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "TransitScatter",
+      "default_branch": "master",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "dark-matter-lensing-auditor",
+      "default_branch": "main",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "technosignature-doppler-search",
+      "default_branch": "main",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "exoearth-cadence-benchmark",
+      "default_branch": "main",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "spectral-noise-budget-studio",
+      "default_branch": "main",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "coronagraph-dark-hole-lab",
+      "default_branch": "main",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "exoplanet-dynamics-lab",
+      "default_branch": "main",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "roman-microlensing-readiness",
+      "default_branch": "main",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "hwo-target-evidence-atlas",
+      "default_branch": "main",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "cross-archive-provenance",
+      "default_branch": "main",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "finding-earth-2",
+      "default_branch": "main",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "betelgeuse-observatory",
+      "default_branch": "main",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "eprv-spectrograph-landscape",
+      "default_branch": "main",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "exohspec-thar-atlas",
+      "default_branch": "main",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "lattice-radiation-twin",
+      "default_branch": "main",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "cosmic-lookback",
+      "default_branch": "main",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "pid-loop-lab",
+      "default_branch": "main",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "Multiverse",
+      "default_branch": "main",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "Biswajit1999.github.io",
+      "default_branch": "main",
+      "status": "exclude provisional non-astronomy or personal"
+    },
+    {
+      "repository": "moving-observer",
+      "default_branch": "main",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "Interstellar-Link-Lab",
+      "default_branch": "main",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "cosmic-expansion-lab",
+      "default_branch": "main",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "cmb-anomaly-lab",
+      "default_branch": "main",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "cosmic-unknowns",
+      "default_branch": "main",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "JWST-Cosmic-Anomaly-Lab",
+      "default_branch": "main",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    },
+    {
+      "repository": "daily-astro-notebooks",
+      "default_branch": "master",
+      "status": "unranked: inspect research scope, provenance, tests and literature before eligibility"
+    }
+  ],
+  "run": {
+    "primary": "rv-activity-disentangler",
+    "date": "2026-12-02",
+    "previous_reported_campaign_commits": 42,
+    "previous_count_not_reaudited": true,
+    "new_verified_primary_commits": [
+      "85f230ccfa040f394926973eb880b838930bc180",
+      "53fc1ce990edfae8a3b269de3f1178cb95f332b7",
+      "83bbdad1ca18784f08fc11179ad39c7ce2aae573",
+      "c4d20c8199b57a26e3fbd0117f29a70e0f57b35b",
+      "0aade74423acbe9f59fe57b55919a9120d7d8acd",
+      "7aa9b76398b3c8cd50ecd0235bee652061bf1274"
+    ],
+    "author_committer": "Biswajit1999 verified for all listed commits",
+    "tests": "Analytic pair fixture and zero-point invariance executed; Vitest CI fix committed; latest workflows queued",
+    "ci_run": "https://github.com/Biswajit1999/rv-activity-disentangler/actions/runs/46987616440",
+    "result": "3 May median short-lag diagnostic decreases 4.24264 to 2.05061 m/s at SNR 200; no pairs at SNR 400. Consistent strict-cut improvement criterion not met. No discovery.",
+    "next": "Review open-exoplanet-discovery-lab source data registry before selecting a distinct experiment."
+  }
+}
