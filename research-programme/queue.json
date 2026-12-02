@@ -32,11 +32,11 @@
         14
       ],
       "total": 89,
-      "last_inspected_commit": "dd927ff290d994521b50a655c5a0529fde792937",
+      "last_inspected_commit": "9a7d2ce506afd80531891c6ae80caa4138c860e2",
       "question": "SPORES-HWO sensitivity under correlated noise and instrument offsets",
-      "evidence": "README records 26 stars, 8260 nightly RVs; source and test review pending",
-      "next_experiment": "Review data registry and check finite-grid censoring by instrument count",
-      "status": "provisional README-based assessment"
+      "evidence": "130 frozen model-target rows; global all-target median K50 4.16 vs bracketed-only 2.077 m/s; reference 1.8375 vs 1.80",
+      "next_experiment": "Audit recovery curve monotonicity and expand amplitude grid and orbital draws",
+      "status": "finite-grid censoring audit completed; derived data only"
     },
     {
       "rank": 2,
@@ -53,7 +53,7 @@
       "question": "Short-lag solar RV selection sensitivity",
       "evidence": "635 accepted L2 records; 264 fixed pairs; CI runner mismatch corrected; new CI queued",
       "next_experiment": "Match independent HARPS-N and irradiance records for 3 May if coverage permits",
-      "status": "experiment completed; CI pending"
+      "status": "experiment completed; CI and deployment passed"
     },
     {
       "rank": 3,
@@ -702,22 +702,37 @@
     }
   ],
   "run": {
-    "primary": "rv-activity-disentangler",
     "date": "2026-12-02",
-    "previous_reported_campaign_commits": 42,
-    "previous_count_not_reaudited": true,
+    "primary": "open-exoplanet-discovery-lab",
     "new_verified_primary_commits": [
-      "85f230ccfa040f394926973eb880b838930bc180",
-      "53fc1ce990edfae8a3b269de3f1178cb95f332b7",
-      "83bbdad1ca18784f08fc11179ad39c7ce2aae573",
-      "c4d20c8199b57a26e3fbd0117f29a70e0f57b35b",
-      "0aade74423acbe9f59fe57b55919a9120d7d8acd",
-      "7aa9b76398b3c8cd50ecd0235bee652061bf1274"
+      "9a7d2ce506afd80531891c6ae80caa4138c860e2"
     ],
-    "author_committer": "Biswajit1999 verified for all listed commits",
-    "tests": "Analytic pair fixture and zero-point invariance executed; Vitest CI fix committed; latest workflows queued",
-    "ci_run": "https://github.com/Biswajit1999/rv-activity-disentangler/actions/runs/46987616440",
-    "result": "3 May median short-lag diagnostic decreases 4.24264 to 2.05061 m/s at SNR 200; no pairs at SNR 400. Consistent strict-cut improvement criterion not met. No discovery.",
-    "next": "Review open-exoplanet-discovery-lab source data registry before selecting a distinct experiment."
-  }
+    "author_committer": "Biswajit1999 verified",
+    "result": "130 frozen model-target rows; global all-target median K50 4.16 vs bracketed-only 2.077 m/s; reference 1.8375 vs 1.80",
+    "tests": "130 rows analyzed in JS; Python snippet not executed; prior baseline CI passed",
+    "next": "euclid-morphology-consistency",
+    "previous_ledger_commit": "fe7c0beb6872f08e2ffefe58c24693760a62127c",
+    "prior_reported_count": 49
+  },
+  "history": [
+    {
+      "primary": "rv-activity-disentangler",
+      "date": "2026-12-02",
+      "previous_reported_campaign_commits": 42,
+      "previous_count_not_reaudited": true,
+      "new_verified_primary_commits": [
+        "85f230ccfa040f394926973eb880b838930bc180",
+        "53fc1ce990edfae8a3b269de3f1178cb95f332b7",
+        "83bbdad1ca18784f08fc11179ad39c7ce2aae573",
+        "c4d20c8199b57a26e3fbd0117f29a70e0f57b35b",
+        "0aade74423acbe9f59fe57b55919a9120d7d8acd",
+        "7aa9b76398b3c8cd50ecd0235bee652061bf1274"
+      ],
+      "author_committer": "Biswajit1999 verified for all listed commits",
+      "tests": "Analytic pair fixture and zero-point invariance executed; Vitest CI fix committed; latest workflows queued",
+      "ci_run": "https://github.com/Biswajit1999/rv-activity-disentangler/actions/runs/46987616440",
+      "result": "3 May median short-lag diagnostic decreases 4.24264 to 2.05061 m/s at SNR 200; no pairs at SNR 400. Consistent strict-cut improvement criterion not met. No discovery.",
+      "next": "Review open-exoplanet-discovery-lab source data registry before selecting a distinct experiment."
+    }
+  ]
 }
